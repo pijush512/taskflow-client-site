@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@600;700&display=swap');
 
-/* ─── Design Tokens ─────────────────────────────────────────────── */
+/* Design Tokens  */
 :root {
   /* Brand colors */
   --color-primary:       #4F46E5; /* Indigo 600 */
@@ -66,7 +66,7 @@
   }
 }
 
-/* ─── Reset & Base ──────────────────────────────────────────────── */
+/*  Reset & Base  */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -87,7 +87,7 @@ body {
   min-height: 100vh;
 }
 
-/* ─── Typography ────────────────────────────────────────────────── */
+/* Typography */
 h1, h2, h3, h4 {
   font-family: var(--font-display);
   font-weight: 700;
@@ -95,7 +95,7 @@ h1, h2, h3, h4 {
   letter-spacing: -0.02em;
 }
 
-/* ─── Layout Utilities ──────────────────────────────────────────── */
+/* Layout Utilities  */
 .container {
   width: 100%;
   max-width: 1100px;
@@ -103,7 +103,7 @@ h1, h2, h3, h4 {
   padding: 0 20px;
 }
 
-/* ─── Button System ─────────────────────────────────────────────── */
+/*  Button System  */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -175,7 +175,7 @@ h1, h2, h3, h4 {
   border-radius: var(--radius-sm);
 }
 
-/* ─── Form Controls ─────────────────────────────────────────────── */
+/*  Form Controls  */
 .form-group {
   display: flex;
   flex-direction: column;
@@ -225,7 +225,7 @@ h1, h2, h3, h4 {
   resize: vertical;
 }
 
-/* ─── Card ──────────────────────────────────────────────────────── */
+/*  Card */
 .card {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -233,7 +233,7 @@ h1, h2, h3, h4 {
   box-shadow: var(--shadow-sm);
 }
 
-/* ─── Badge System ──────────────────────────────────────────────── */
+/* Badge System  */
 .badge {
   display: inline-flex;
   align-items: center;
@@ -252,7 +252,7 @@ h1, h2, h3, h4 {
 .badge-medium     { background: var(--color-medium);   color: var(--color-medium-text); }
 .badge-high       { background: var(--color-high);     color: var(--color-high-text); }
 
-/* ─── Loading Spinner ────────────────────────────────────────────── */
+/* Loading Spinner  */
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
@@ -266,7 +266,7 @@ h1, h2, h3, h4 {
   animation: spin 0.7s linear infinite;
 }
 
-/* ─── Empty & Error States ───────────────────────────────────────── */
+/*  Empty & Error States */
 .empty-state {
   display: flex;
   flex-direction: column;
@@ -282,7 +282,7 @@ h1, h2, h3, h4 {
   opacity: 0.4;
 }
 
-/* ─── Responsive ─────────────────────────────────────────────────── */
+/*  Responsive  */
 @media (max-width: 640px) {
   .container {
     padding: 0 16px;

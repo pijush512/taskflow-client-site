@@ -16,7 +16,7 @@
   font-size: 0.9rem;
 }
 
-/* ─── Filter Bar ─────────────────────────────────────────────────── */
+/*Filter Bar*/
 .filters {
   display: flex;
   gap: 12px;
@@ -36,7 +36,7 @@
   flex-shrink: 0;
 }
 
-/* ─── Loading ─────────────────────────────────────────────────────── */
+/* Loading */
 .loadingWrap {
   display: flex;
   flex-direction: column;
@@ -45,7 +45,7 @@
   padding: 60px;
 }
 
-/* ─── Task List ──────────────────────────────────────────────────── */
+/* Task List */
 .taskList {
   padding: 0;
   overflow: hidden;
@@ -72,7 +72,7 @@
   color: var(--color-text-muted);
 }
 
-/* ─── Checkbox ───────────────────────────────────────────────────── */
+/* Checkbox */
 .checkbox {
   width: 22px;
   height: 22px;
@@ -100,7 +100,7 @@
   color: #fff;
 }
 
-/* ─── Task Info ──────────────────────────────────────────────────── */
+/* Task Info */
 .taskInfo {
   display: flex;
   flex-direction: column;
@@ -130,7 +130,7 @@
   color: var(--color-text-muted);
 }
 
-/* ─── Task Actions ───────────────────────────────────────────────── */
+/*  Task Actions */
 .taskActions {
   display: flex;
   gap: 4px;
@@ -143,7 +143,7 @@
   opacity: 1;
 }
 
-/* ─── Pagination ─────────────────────────────────────────────────── */
+/* Pagination */
 .pagination {
   display: flex;
   align-items: center;
@@ -157,7 +157,7 @@
   color: var(--color-text-muted);
 }
 
-/* ─── Mobile ─────────────────────────────────────────────────────── */
+/*  Mobile */
 @media (max-width: 640px) {
   .pageHeader {
     flex-direction: column;
@@ -176,7 +176,7 @@
   }
 
   .taskActions {
-    opacity: 1; /* Always visible on mobile */
+    opacity: 1;
   }
 
   .taskRow {

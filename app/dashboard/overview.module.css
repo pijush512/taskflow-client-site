@@ -23,7 +23,7 @@
   font-size: 0.9375rem;
 }
 
-/* ─── Stats Grid ────────────────────────────────────────────────── */
+/*  Stats Grid */
 .statsGrid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -57,7 +57,7 @@
   font-weight: 500;
 }
 
-/* ─── Section ───────────────────────────────────────────────────── */
+/* Section  */
 .section {
   margin-top: 8px;
 }
@@ -74,7 +74,7 @@
   color: var(--color-text);
 }
 
-/* ─── Recent List ───────────────────────────────────────────────── */
+/*  Recent List */
 .recentList {
   padding: 0;
   overflow: hidden;
@@ -125,7 +125,7 @@
   flex-shrink: 0;
 }
 
-/* ─── Responsive ─────────────────────────────────────────────────── */
+/*  Responsive  */
 @media (max-width: 900px) {
   .statsGrid {
     grid-template-columns: repeat(2, 1fr);
